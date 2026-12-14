@@ -1,0 +1,6 @@
+{
+  "name": "AeroCombat Dogfight Screensaver",
+  "description": "Continuous dynamic 3D jetfighter dogfight simulation Screensaver featuring 2 Orange vs 4 Purple tactical fighters, realistic flight dynamics, missile tracking, flares, and cinematic camera choreography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

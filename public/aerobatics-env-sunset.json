@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skyTheme": "twilight",
+  "cloudMode": "volumetric",
+  "config": {
+    "volumetricClouds": {
+      "whitePoint": 0.66,
+      "grayPoint": -0.14,
+      "contrast": 0.52,
+      "coverage": 0.48,
+      "density": 4,
+      "shadowStrength": 0.024,
+      "baseAltitude": 214,
+      "layerThickness": 110,
+      "curvature": 0.06,
+      "fogBlend": 0.55,
+      "windSpeed": 1
+    },
+    "canopyClouds": {
+      "canopyHeight": 328,
+      "canopyCoverage": 0.46,
+      "canopyOpacity": 0.65,
+      "beltInnerHeight": 224,
+      "beltDrop": 200,
+      "beltCoverage": 0.44,
+      "beltOpacity": 0.74
+    },
+    "atmosphere": {
+      "fogDensity": 0.00026,
+      "fogHorizonMix": 0.9,
+      "sunElevationDeg": 45,
+      "sunAzimuthDeg": 49.4,
+      "sunIntensity": 3.2,
+      "exposure": 1
+    },
+    "terrain": {
+      "hexRadiusCells": 120,
+      "baseTriSide": 24,
+      "maxSubdivisionLevel": 2
+    },
+    "forest": {
+      "density": 1,
+      "treeScale": 0.3,
+      "maxDistance": 2150
+    }
+  }
+}
